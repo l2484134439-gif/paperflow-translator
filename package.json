@@ -1,0 +1,9 @@
+{
+  "name": "paperflow-translator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web tool for full-paper academic PDF translation with formula protection and layout-aware preview.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
